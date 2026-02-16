@@ -1,0 +1,8 @@
+
+<h2>Products List</h2>
+
+<div *ngFor="let product of products">
+  <h4>{{ product.name }} - {{ product.price }} BDT</h4>
+  <button (click)="addToCart(product)">Add to Cart</button>
+  <hr>
+</div>
